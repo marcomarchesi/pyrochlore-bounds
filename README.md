@@ -1,5 +1,6 @@
 # Certified Thermodynamic-Limit Lower Bound for the 3D Spin-1/2 Pyrochlore Antiferromagnet
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25214331.svg)](https://doi.org/10.5281/zenodo.25214331)
 [![Exact Rational Certificate](https://img.shields.io/badge/Certificate-Exact%20Rational%20(Fraction)-059669)](#quick-verification)
 [![Bound](https://img.shields.io/badge/e__GS%20%E2%89%A5--0.539668116433%20J-2563eb)](#main-result)
 [![Gain vs Jan 2026](https://img.shields.io/badge/Improvement-%2B0.010164%20J%2Fsite-d97706)](#ablation-study)
@@ -10,6 +11,7 @@ $$e_{\mathrm{GS}} \;\ge\; -0.539668116433\,J \qquad (N \to \infty)$$
 
 improving by **`+0.010164 J/site`** upon the January 2026 18-site cluster benchmark of Kránitz & Penc (`e_GS >= -0.549832 J`, [arXiv:2601.07800](https://arxiv.org/abs/2601.07800)) and closing roughly **17%** of the remaining gap to variational / DMRG estimates (`e_GS ≈ -0.490 J`) — **without using any cluster larger than 18 spins**.
 
+> **Preprint (Zenodo DOI):** [10.5281/zenodo.25214331](https://doi.org/10.5281/zenodo.25214331)  
 > **Paper:** [`paper/pyrochlore_bounds.pdf`](paper/pyrochlore_bounds.pdf) (LaTeX source: [`paper/pyrochlore_bounds.tex`](paper/pyrochlore_bounds.tex))  
 > **Author:** Marco Marchesi ([marco@heynod.si](mailto:marco@heynod.si))
 
@@ -142,6 +144,8 @@ If you use these bounds, certificates, or the multi-cluster zero-sum operator-ga
   author       = {Marco Marchesi},
   title        = {Multi-Cluster Zero-Sum Counterterms for Rigorous Ground-State Energy Bounds of the Three-Dimensional Pyrochlore Antiferromagnet},
   year         = {2026},
-  howpublished = {\url{https://github.com/marcomarchesi/pyrochlore-bounds}}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25214331},
+  url          = {https://doi.org/10.5281/zenodo.25214331}
 }
 ```
